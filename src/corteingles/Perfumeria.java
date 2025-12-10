@@ -11,5 +11,6 @@ package corteingles;
 public class Perfumeria {
      public static void main(String[] args) {
          System.out.print("Perfumeria");
+         System.out.print("Hombre");
     }
 }
